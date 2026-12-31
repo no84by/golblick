@@ -2,6 +2,12 @@
 
 The Nextcloud app's changes. Versions before 0.8.1 are in the [releases on GitHub](https://github.com/AkshayRao27/golblick/releases), which also cover the command-line tool and the desktop viewer. From 2026.12.0 a version is the year, the month and a count of that month's releases.
 
+## Unreleased
+
+### Fixed
+
+- Cached panoramas, opening views, steadying tracks and stitched copies of deleted files and accounts stayed in the app's data. A daily job now removes them, once a file is gone from the file cache, so after the trash is emptied.
+
 ## 2027.1.0 - 2027-01-02
 
 ### Fixed
